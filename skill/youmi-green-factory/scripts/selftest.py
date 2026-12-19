@@ -171,7 +171,7 @@ else:
 # ⑤ 按模板填写
 try:
     T = load('template_fill')
-    tpl = os.path.join(ROOT, 'assets', '模板', '内置通用_绿色工厂评价报告模板.docx')
+    tpl = os.path.join(ROOT, 'assets', '内置通用_绿色工厂评价报告模板.docx')
     spec = os.path.join(tmp, '填写稿.md')
     with open(os.path.join(tmp, 'x.png'), 'wb') as f:
         f.write(png_bytes(900, 600))

@@ -1,7 +1,22 @@
 ---
-name: youmi-green-factory
-description: 绿色工厂申报全流程专家（国家级、省级、市级、区县级通用，含复核和动态管理）。先联网检索用户所在地最新通知；有申报模板就在模板上原样填写，没有模板就按工业节能与绿色发展管理平台的填报内容出平台填报稿。带领企业员工或咨询人员完成：政策检索与申报路径、资格体检、读取资料（扫描版PDF、Word、Excel、照片）、访谈补问、指标计算与预评分、正文编制与合规扩写、插图版证明材料附件（Word）和按编号上传PDF、配套文书、全量查漏、交付自查，以及与企业、主管部门的沟通、修改和迎检；全程风险提示和核实标记。用户提到绿色工厂、绿色制造、绿色工厂申报/评价/复核/动态管理、自评价报告、GB/T 36132、梯度培育、工业节能与绿色发展管理平台时使用。不用于智能工厂、专精特新等其他项目。
+name: 'youmi-green-factory'
+display_name: '悠米一下·绿色工厂申报'
+display_name_en: 'Youmi Green Factory Application'
+description: '绿色工厂申报全流程专家（国家级、省级、市级、区县级通用，含复核和动态管理）。先联网检索用户所在地最新通知；有申报模板就在模板上原样填写，没有模板就按工业节能与绿色发展管理平台的填报内容出平台填报稿。带领企业员工或咨询人员完成：政策检索与申报路径、资格体检、读取资料（扫描版PDF、Word、Excel、照片）、访谈补问、指标计算与预评分、正文编制与合规扩写、插图版证明材料附件（Word）和按编号上传PDF、配套文书、全量查漏、交付自查，以及与企业、主管部门的沟通、修改和迎检；全程风险提示和核实标记。用户提到绿色工厂、绿色制造、绿色工厂申报/评价/复核/动态管理、自评价报告、GB/T 36132、梯度培育、工业节能与绿色发展管理平台时使用。不用于智能工厂、专精特新等其他项目。'
+description_zh: '绿色工厂申报全流程助手：查最新政策、读资料、写正文、出插图版附件和平台填报稿'
+description_en: 'End-to-end assistant for China''s Green Factory application (national, provincial, municipal): latest policy search, evidence reading, report writing, illustrated attachments and platform filing drafts.'
+version: '2.1.1'
+author: '悠米一下'
+examples_zh:
+  - '帮我申报绿色工厂，资料在桌面的材料收集文件夹'
+  - '帮我看看这份绿色工厂申报材料能打多少分、还差什么'
+  - '帮我生成插图版的证明材料附件和平台填报稿'
+examples_en:
+  - 'Help me apply for the Green Factory program; my documents are in the folder on the desktop'
+  - 'Review my Green Factory application and tell me the estimated score and gaps'
+  - 'Generate illustrated evidence attachments and a platform filing draft'
 ---
+
 
 # 悠米一下·绿色工厂申报技能 v2.1.1
 
